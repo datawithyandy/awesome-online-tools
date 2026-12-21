@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "CalculatorHaven",
+    "url": "https://www.getcalculatorhaven.com",
+    "description": "Free online calculators for everyday questions and calculations, with instant results in your browser and no sign-up required to use.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
