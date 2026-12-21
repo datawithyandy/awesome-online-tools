@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "BusinessHaven",
+    "url": "https://www.getbusinesshaven.com",
+    "description": "Free invoice, quote, and everyday business tools that run in your browser, with no sign-up required to get started.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
