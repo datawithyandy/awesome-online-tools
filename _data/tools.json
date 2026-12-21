@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "NetworkHaven",
+    "url": "https://www.getnetworkhaven.com",
+    "description": "Free network, DNS, and IP diagnostic tools for checking connections and addresses online, with no sign-up required to use.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
