@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "ImageHaven",
+    "url": "https://www.getimagehaven.com",
+    "description": "Free online image tools for everyday photo tasks, running in your browser with no sign-up required to get started.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
