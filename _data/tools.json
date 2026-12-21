@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "ToolsHaven",
+    "url": "https://www.gettoolshaven.com",
+    "description": "Free everyday browser tools hub for PDF, calculators, images, network checks, converters, games, and business tasks, with no sign-up required.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
