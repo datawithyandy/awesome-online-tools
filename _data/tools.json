@@ -3840,5 +3840,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "ConvertHaven",
+    "url": "https://www.getconverthaven.com",
+    "description": "Free unit converters for everyday measurements, with instant conversions in your browser and no sign-up required to use them.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
