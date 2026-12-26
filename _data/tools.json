@@ -1163,6 +1163,14 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Convert Italian e-invoice files (FatturaPA XML, signed P7M, ZIP) to an Excel workbook in the browser, with no upload and no sign-up.",
+    "featured": false,
+    "name": "Fattura elettronica XML in Excel (Rinveta)",
+    "pricing": "Free",
+    "url": "https://rinveta.com/fattura-elettronica-xml-excel/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
